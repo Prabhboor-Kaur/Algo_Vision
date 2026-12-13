@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALGO VISION</title>
+
+<style>
+body { 
+    margin: 0;
+    padding: 0;
+    background-color: lavender;
+    color: navy;
+}
+
+.navbar {
+    background-color: navy;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0;
+}
+
+.navbar span {
+    color: lavender;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.navbar a:hover {
+    color: lavender;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: navy;
+}
+
+.hero h1 span {
+    color: purple;
+}
+
+.hero p {
+    font-size: 18px;
+    color: darkslategray;
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background-color: purple;
+}
+
+.about, .white-section {
+    background-color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.about h2, .white-section h2 {
+    color: navy;
+    font-size: 30px;
+}
+
+.about p, .white-section p {
+    color: darkslategray;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.content {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.content h1, .content h2 {
+    color: navy;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.module-card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid white;
+    transition: 0.3s;
+}
+
+.module-card:hover {
+    transform: translateY(-8px);
+    border-color: purple;
+}
+
+.module-card h3 {
+    color: purple;
+}
+
+.module-card p {
+    color: darkslategray;
+    line-height: 1.6;
+}
+
+.module-card a {
+    color: navy;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.module-card a:hover {
+    color: purple;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    width: 85%;
+}
+
+th, td {
+    border: 1px solid purple;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: navy;
+    color: white;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: lavender;
+}
+
+footer a {
+    color: lavender;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .module-card {
+        width: 80%;
+    }
+
+    table {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>ALGO <span>VISION</span></h2>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#modules">Modules</a>
+        <a href="#algorithm">Algorithms</a>
+        <a href="#htmlcss">HTML & CSS</a>
+        <a href="#responsive">Responsive Design</a>
+        <a href="#effects">CSS Effects</a>
+        <a href="#knowledge">Knowledge Hub</a>
+    </div>
+</div>
+
+<section class="hero" id="home">
+    <h1 class="animate__animated animate__fadeInDown"
+>Think Beyond Code.<br><span>Understand Computer Science.</span></h1>
+    <p>
+        Explore programming concepts, understand algorithms
+        and discover the world of web development through
+        simple and structured learning.
+    </p>
+    <a href="#modules" class="button">Explore Modules</a>
+</section>
+
+<section class="about" id="about">
+    <h2>What is Algo Vision?</h2>
+    <p>
+        Algo Vision is a learning platform designed to make
+        computer science concepts easier to understand.
+        It brings together programming fundamentals,
+        algorithms and web development in one place.
+    </p>
+</section>
+
+<section class="content" id="modules">
+    <h1>Explore Our Modules</h1>
+    <div class="container">
+
+        <div class="module-card">
+            <h3>Algorithm Lab</h3>
+            <p>Understand searching techniques and basic sorting concepts.</p>
+            <a href="#algorithm">Explore More →</a>
+        </div>
+
+        <div class="module-card">
+            <h3>HTML & CSS Studio</h3>
+            <p>Learn webpage structure, styling and CSS selectors.</p>
+            <a href="#htmlcss">Explore More →</a>
+        </div>
+
+        <div class="module-card">
+            <h3>Responsive Design</h3>
+            <p>Discover Flexbox and media queries.</p>
+            <a href="#responsive">Explore More →</a>
+        </div>
+
+        <div class="module-card">
+            <h3>CSS Effects Studio</h3>
+            <p>Explore transitions, transforms and animations.</p>
+            <a href="#effects">Explore More →</a>
+        </div>
+
+        <div class="module-card">
+            <h3>Knowledge Hub</h3>
+            <p>Revise important Computer Science concepts.</p>
+            <a href="#knowledge">Explore More →</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="content" id="algorithm">
+    <h1>Algorithm Lab</h1>
+    <p>Explore basic searching and sorting algorithms.</p>
+
+    <div class="container">
+        <div class="module-card">
+            <h3>Linear Search</h3>
+            <p>Checks each element one by one until the required element is found.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Binary Search</h3>
+            <p>Divides a sorted array into two halves repeatedly to find an element.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Bubble Sort</h3>
+            <p>Compares adjacent elements and swaps them if they are in the wrong order.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Selection Sort</h3>
+            <p>Finds the smallest element and places it in its correct position.</p>
+        </div>
+    </div>
+</section>
+
+<section class="white-section" id="htmlcss">
+    <h2>HTML & CSS Studio</h2>
+    <p>Discover how webpages are structured and styled.</p>
+
+    <div class="container">
+        <div class="module-card">
+            <h3>HTML Structure</h3>
+            <p>HTML creates the basic structure of a webpage using tags and elements.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>HTML Elements</h3>
+            <p>Headings, paragraphs, images and links organise webpage content.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>CSS Selectors</h3>
+            <p>Selectors help us choose HTML elements and apply styles.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Colors & Backgrounds</h3>
+            <p>CSS adds colours and backgrounds to webpages.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Margins & Padding</h3>
+            <p>Margins create outside space and padding creates inside space.</p>
+        </div>
+    </div>
+</section>
+
+<section class="content">
+    <h1>CSS Box Model</h1>
+    <p>Every HTML element can be represented as a rectangular box.</p>
+
+    <div class="container">
+        <div class="module-card">
+            <h3>Content</h3>
+            <p>The actual text or image inside an element.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Padding</h3>
+            <p>Space between the content and the border.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Border</h3>
+            <p>The boundary surrounding the content and padding.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Margin</h3>
+            <p>Space outside the border of an element.</p>
+        </div>
+    </div>
+</section>
+
+<section class="white-section" id="responsive">
+    <h2>Responsive Design</h2>
+    <p>Learn how webpages adjust to different screen sizes.</p>
+
+    <div class="container">
+        <div class="module-card">
+            <h3>Flexbox</h3>
+            <p>Arranges webpage elements in rows or columns.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Justify Content</h3>
+            <p>Controls alignment along the main axis.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Align Items</h3>
+            <p>Controls alignment along the cross axis.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Flex Wrap</h3>
+            <p>Allows items to move to the next line when needed.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Media Queries</h3>
+            <p>Change CSS styles according to screen size.</p>
+        </div>
+    </div>
+</section>
+
+<section class="content" id="effects">
+    <h1>CSS Effects Studio</h1>
+    <p>Explore effects that make webpages attractive.</p>
+
+    <div class="container">
+        <div class="module-card">
+            <h3>Hover Effects</h3>
+            <p>Change the appearance of elements when the mouse moves over them.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Transitions</h3>
+            <p>Make changes in CSS properties happen smoothly.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Translate</h3>
+            <p>Moves an element from its original position.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Rotate</h3>
+            <p>Rotates an element around a fixed point.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Scale</h3>
+            <p>Changes the size of an element.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Animations</h3>
+            <p>Allow elements to change their styles over time using keyframes.</p>
+        </div>
+    </div>
+</section>
+
+<section class="white-section" id="knowledge">
+    <h2>Knowledge Hub</h2>
+    <p>Revise important programming and web development concepts.</p>
+
+    <div class="container">
+        <div class="module-card">
+            <h3>Variables</h3>
+            <p>Named memory locations used to store data.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Data Types</h3>
+            <p>Define the type of value a variable can store.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Loops</h3>
+            <p>Repeat a set of statements while a condition is satisfied.</p>
+        </div>
+
+        <div class="module-card">
+            <h3>Arrays</h3>
+            <p>Store multiple values of the same data type under one name.</p>
+        </div>
+    </div>
+</section>
+
+<section class="content">
+    <h1>Quick Revision Table</h1>
+
+    <table>
+        <tr>
+            <th>Concept</th>
+            <th>Purpose</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>Webpage Structure</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Webpage Styling</td>
+        </tr>
+        <tr>
+            <td>Arrays</td>
+            <td>Store Multiple Values</td>
+        </tr>
+        <tr>
+            <td>Linear Search</td>
+            <td>Find an Element</td>
+        </tr>
+        <tr>
+            <td>Bubble Sort</td>
+            <td>Arrange Elements</td>
+        </tr>
+        <tr>
+            <td>Flexbox</td>
+            <td>Arrange Webpage Items</td>
+        </tr>
+    </table>
+</section>
+
+<section class="white-section">
+    <h2>Why Choose Algo Vision?</h2>
+    <p>Simple Learning | Logical Thinking | Creative Exploration</p>
+</section>
+
+<footer>
+    <h2>ALGO VISION</h2>
+    <p>Understand the Logic. Explore the Technology.</p>
+    <p>© 2026 ALGO VISION. All Rights Reserved.</p>
+    <a href="#home">Back to Top</a>
+</footer>
+
+</body>
+</html>
